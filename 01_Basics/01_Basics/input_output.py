@@ -80,3 +80,24 @@ print("Welcome to", College_Name)
 
 
 # Q5. Take a number as input and print its square.
+
+# Concept:
+# input(), int(), variables, exponentiation
+
+# Logic:
+# 1. Take a number from the user.
+# 2. Convert it into an integer.
+# 3. Calculate its square.
+# 4. Display the result.
+
+# Solution:
+num = int(input("Enter a number: "))
+
+square = num ** 2
+
+print("Square =", square)
+
+# Output:
+# Enter a number: 5
+# Square = 25
+
