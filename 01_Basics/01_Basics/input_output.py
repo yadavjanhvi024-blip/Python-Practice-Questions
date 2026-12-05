@@ -62,5 +62,21 @@ print("Sum =", result)
 # Sum = 30
 
 # Q4. Take your college name as input and print a welcome message.
+# Concept:
+# input(), print(), variables
+
+# Logic:
+# 1. Take input from the user.
+# 2. store the college name in a variable.
+# 3. Display the college name.
+
+# solution:
+College_Name = input("Enter your college name: ")
+print("Welcome to", College_Name)
+
+# output:
+# Enter your college name: Bansal college
+# Welcome to Bansal college
+
 
 # Q5. Take a number as input and print its square.
