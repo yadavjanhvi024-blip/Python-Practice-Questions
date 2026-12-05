@@ -2,6 +2,7 @@
 # Beginner Level
 
 # Q1. Print Hello World.
+print("Hello World")
 
 # Q2. Take user's name as input and print it.
 
