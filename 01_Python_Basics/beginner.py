@@ -71,6 +71,14 @@ print("Division is: ",result)
 # Q9. Find the cube of a number.
 
 # Q10. Calculate the average of three numbers.
+num1 = 10
+num2 = 5
+num3 = 2
+result = (num1+num2+num3)/3
+print("Average is:",result)
+
+# output is:
+# Average is:5.6666666
 
 # Q11. Calculate the area of a rectangle.
 
