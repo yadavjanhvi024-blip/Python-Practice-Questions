@@ -5,6 +5,8 @@ name = input("Enter your name: ")
 print("Your name is", name)
 
 # Q2. Take your age as input and print it.
+age = input("Enter your age: ")
+print("Your age is", age)
 
 # Q3. Take two numbers as input and print their sum.
 
